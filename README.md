@@ -52,3 +52,10 @@ Vieles davon sind Schätzungen, vor allem für die ersten vier Milliarden Jahre.
 ## Hinweis zu den Bildern
 
 Die Bilder sind mit KI erzeugt (OpenAI) und keine wissenschaftlichen Rekonstruktionen. Code und Texte sind mit Claude entstanden.
+
+## Lizenz
+
+- **Code und Texte** (`widget/` und diese README): [MIT-Lizenz](LICENSE). Du darfst alles nutzen, ändern und weitergeben, solange der Lizenztext dabeibleibt.
+- **Bilder** (alle `.jpg`): [CC0 1.0](LICENSE-BILDER). Du darfst sie ohne Bedingungen verwenden, auch ohne Namensnennung.
+
+*English: Code and texts are MIT licensed, all images are CC0.*
